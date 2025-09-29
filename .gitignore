@@ -1,0 +1,33 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+
+# Coverage reports
+coverage/
+
+# Build output
+dist/
+build/
+
+# IDE / Editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Optional: OS-specific files
+Thumbs.db
